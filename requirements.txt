@@ -1,0 +1,12 @@
+docling>=1.0.0
+docling-granite>=0.1.0
+pymilvus>=2.3.0
+gradio>=4.0.0
+python-docx>=1.1.0
+Pillow>=10.0.0
+numpy>=1.24.0
+networkx>=3.0
+spacy>=3.7.0
+sentence-transformers>=2.2.0
+tqdm>=4.66.0
+python-dotenv>=1.0.0

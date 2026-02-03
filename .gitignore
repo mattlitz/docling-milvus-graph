@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Project specific
+*.json
+!package.json
+processed_docs.json
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# Milvus data (if using local instance)
+milvus_data/
+
+# Document files (add your own patterns)
+# *.pdf
+# *.docx
+# *.txt
+
+# OS
+.DS_Store
+Thumbs.db
